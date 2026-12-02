@@ -1,4 +1,3 @@
-
 const startDate = new Date("2021-11-17T23:00:00");
 const musicToggle = document.getElementById("music-toggle");
 const musicNext = document.getElementById("music-next");
@@ -373,8 +372,38 @@ if (travelMapElement) {
 
             {
                 name: "Starved Rock, IL",
+                coordinates: [41.921375, -87.633842],
+                photo: "images/zoo.jpeg",
+            },
+
+            {
+                name: "Forest Park, MO",
+                coordinates: [38.638901, -90.284599],
+                photo: "images/forrest-park.jpeg",
+            },
+
+            {
+                name: "Cuivre River State Park, MO",
+                coordinates: [39.033610, -90.930830],
+                photo: "images/cuivre-river-state-park.jpeg",
+            },
+            
+            {
+                name: "Lincoln Park Zoo, IL",
                 coordinates: [41.3186, -88.9934],
                 photo: "images/starved-rock.png",
+            },
+
+            {
+                name: "Alma, AR",
+                coordinates: [35.477863, -94.221878],
+                photo: "images/alma.PNG",
+            },
+
+            {
+                name: "Castlewood State Park, MO",
+                coordinates: [38.547276, -90.544012],
+                photo: "images/castlewood.jpeg",
             },
 
             {
