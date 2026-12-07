@@ -373,7 +373,7 @@ if (travelMapElement) {
             {
                 name: "Starved Rock, IL",
                 coordinates: [41.921375, -87.633842],
-                photo: "images/zoo.jpeg",
+                photo: "images/starved-rock.png",
             },
 
             {
@@ -391,7 +391,7 @@ if (travelMapElement) {
             {
                 name: "Lincoln Park Zoo, IL",
                 coordinates: [41.3186, -88.9934],
-                photo: "images/starved-rock.png",
+                photo: "images/zoo.jpeg",
             },
 
             {
